@@ -1,2 +1,2 @@
-[Расходы](https://docs.google.com/spreadsheets/d/1C-mpk698euGu5UjOGG_1Hr9sN76nt70RlOc5NaRIA04/edit) на проект
-Не разобранные [вопросы](https://docs.google.com/document/d/1-4gIizv4WN3AZAsjuZQCoN7qsOnMkDXl_dk8CH6Ed1Y/edit)
+[Расходы на проект](https://docs.google.com/spreadsheets/d/1C-mpk698euGu5UjOGG_1Hr9sN76nt70RlOc5NaRIA04/edit)
+[Не разобранные вопросы](https://docs.google.com/document/d/1-4gIizv4WN3AZAsjuZQCoN7qsOnMkDXl_dk8CH6Ed1Y/edit)
