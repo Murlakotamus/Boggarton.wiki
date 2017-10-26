@@ -1,0 +1,1 @@
+[Ссылка на редактирование схемы](https://docs.google.com/drawings/d/11jueNjOIt4XVBZ48O_yLiyBXFbxFiibIvF2_LWS4pPk/edit).
