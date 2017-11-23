@@ -1,4 +1,4 @@
-- [Разработка сюжета](https://www.evernote.com/pub/arhiza/boggarton#st=p&n=0ab0463d-19f3-41d4-9675-02b0b9430249)
+- [Разработка сюжета](https://www.evernote.com/pub/arhiza/boggarton)
 - [Структура проекта](https://docs.google.com/drawings/d/11jueNjOIt4XVBZ48O_yLiyBXFbxFiibIvF2_LWS4pPk/edit)
 - [Расходы на проект](https://docs.google.com/spreadsheets/d/1C-mpk698euGu5UjOGG_1Hr9sN76nt70RlOc5NaRIA04/edit)
 - [Не разобранные вопросы](https://docs.google.com/document/d/1-4gIizv4WN3AZAsjuZQCoN7qsOnMkDXl_dk8CH6Ed1Y/edit)
