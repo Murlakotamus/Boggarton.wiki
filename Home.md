@@ -1,2 +1,2 @@
 Структура классов и пакетов:
-![boggarton](https://user-images.githubusercontent.com/32313160/43848179-15a042b0-9b3b-11e8-8903-27c4ace2f3cb.png)
+![boggarton](https://user-images.githubusercontent.com/32313160/44430024-1c20d980-a5a2-11e8-8b1a-5c6859bc5be5.png)
