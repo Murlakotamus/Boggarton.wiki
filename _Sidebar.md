@@ -1,4 +1,3 @@
-- [Разработка сюжета](https://www.evernote.com/pub/arhiza/boggarton)
 - [Структура проекта](https://docs.google.com/drawings/d/11jueNjOIt4XVBZ48O_yLiyBXFbxFiibIvF2_LWS4pPk/edit)
 - [Расходы на проект](https://docs.google.com/spreadsheets/d/1C-mpk698euGu5UjOGG_1Hr9sN76nt70RlOc5NaRIA04/edit)
 - [Смета на тестовую озвучку](https://docs.google.com/spreadsheets/d/1qMpV9P-DBIKkf9RBkaVtDyfBf0dbrx-6r2zP0fbhj8Y/edit)
